@@ -1,0 +1,27 @@
+Project Name: Arrays and Functions in JavaScript
+
+Description:
+This project demonstrates the use of arrays and functions in JavaScript.
+
+Features:
+- Find the maximum number in an array.
+- Calculate the sum of all array elements.
+- Count the odd numbers in an array.
+
+Files:
+- index.html
+- styles.css
+- script.js
+
+Technologies Used:
+- HTML
+- CSS
+- JavaScript
+
+How to Run:
+1. Open the project folder.
+2. Open index.html in a web browser or run it using Live Server.
+3. Open the browser console (F12 → Console) to view the output if it is printed using console.log().
+
+Author:
+Ashish Kumar
